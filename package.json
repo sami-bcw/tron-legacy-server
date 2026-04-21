@@ -1,0 +1,26 @@
+{
+  "name": "tron-legacy-server",
+  "version": "1.0.0",
+  "description": "A minimal Tron Legacy themed Express.js server with TypeScript.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "express",
+    "typescript",
+    "tron",
+    "legacy"
+  ],
+  "author": "AI",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.17",
+    "typescript": "^5.3.3"
+  }
+}
